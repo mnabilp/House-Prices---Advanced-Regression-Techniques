@@ -2,8 +2,6 @@
 
 Sistem prediksi harga jual rumah berdasarkan karakteristik fisik, lokasi, dan kualitas bangunan, menggunakan Random Forest Regressor dengan pipeline preprocessing end-to-end dan evaluasi berbasis RMSLE sesuai standar Kaggle.
 
-> **Catatan:** Project ini merupakan bagian dari Milestone 2 individu pada Hacktiv8 Data Science Bootcamp. Notebook mencakup full pipeline dari EDA, feature engineering, model training & comparison, hyperparameter tuning, hingga inferensi terhadap data baru.
-
 ---
 
 ## Daftar Isi
